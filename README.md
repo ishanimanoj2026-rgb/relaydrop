@@ -34,7 +34,7 @@ Built with **zero external runtime dependencies** using **Node.js 24 built-ins**
 
 ### Run locally
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/ishanimanoj2026-rgb/relaydrop.git
 cd relaydrop
 npm start
 ```
